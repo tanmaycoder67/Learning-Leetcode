@@ -6,7 +6,7 @@ class Solution:
         for i in (set(str(n))):
             w.append(int(i))
             p.append(str(n).count(str(i)))
-        for i in w:
-            pw.append(i*p[w.index(i)])
-        return (sum(pw))
-        
+        s=0
+        for i in range(len(w)):
+            s=s+int(str(w[i]*p[i]))
+        return (s)
