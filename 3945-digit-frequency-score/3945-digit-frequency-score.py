@@ -8,5 +8,5 @@ class Solution:
             p.append(str(n).count(str(i)))
         s=0
         for i in range(len(w)):
-            s=s+int(str(w[i]*p[i]))
+            s=s+int(str(p[i]))*w[i]
         return (s)
