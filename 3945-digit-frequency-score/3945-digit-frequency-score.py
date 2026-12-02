@@ -2,7 +2,7 @@ class Solution:
     def digitFrequencyScore(self, n: int) -> int:
         p=[]
         w=[]
-        pw=[]
+    
         for i in (set(str(n))):
             w.append(int(i))
             p.append(str(n).count(str(i)))
