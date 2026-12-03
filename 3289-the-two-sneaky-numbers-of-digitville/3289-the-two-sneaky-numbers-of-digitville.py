@@ -1,8 +1,11 @@
 class Solution:
     def getSneakyNumbers(self, nums: List[int]) -> List[int]:
-        rew=[]
-        for i in set(nums):
-            if nums.count(i)>1:
-                rew.append(i)
-        return (rew)
+        seen = set()
+        sneak = []
+        for n in nums:
+            if n in seen:
+                sneak.append(n)
+            else:
+                seen.add(n)
+        return sneak
         
