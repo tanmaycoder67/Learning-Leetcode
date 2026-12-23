@@ -1,3 +1,7 @@
+# https://leetcode.com/u/I_Am_Weasel/
+_TRANS = bytes.maketrans(ascii_lowercase.encode(), bytes(range(26)))
+
+
 class Solution:
     def appealSum(self, s: str) -> int:
         st = set()
